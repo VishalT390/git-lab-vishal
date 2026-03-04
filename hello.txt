@@ -1,4 +1,4 @@
 My 1st line in git
 My 2nd line in git
-
 My 3rd line in git
+My 4th line in git
